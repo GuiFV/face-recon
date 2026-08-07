@@ -12,7 +12,13 @@ venv/
 env/
 
 # environment and secrets
+# .env.* covers the backups people leave behind while tweaking settings
+# (.env.bak, .env.old, .env.2024-01). Those carry the same real keys as .env
+# and the bare `.env` rule does not match them, so a single `git add -A` would
+# publish them. .env.example is the tracked template and stays.
 .env
+.env.*
+!.env.example
 *.key
 
 # local-only docs (plan, decisions, alarm spec: contain home/network internals)
