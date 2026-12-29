@@ -133,3 +133,13 @@ the package stays light to import and test.
 - No hardware control in the box: it emits webhooks; you wire what they do.
 - No video recording / NVR.
 - No custom model training (pre-trained person + pose models; identity needs only enrolment).
+
+## License
+
+face-recon is source-available under the [PolyForm Small Business License 1.0.0](LICENSE). It is
+free for individuals, research, education, nonprofits, government, and companies with fewer than
+100 people and under 1,000,000 USD (2019, inflation-adjusted) annual revenue. Larger companies
+need a separate licence: <guilhermeviotti@gmail.com>.
+
+This licence covers the code in this repository only. Third-party libraries and pre-trained models
+keep their own licences, and some models (such as InsightFace's) do not allow commercial use.
